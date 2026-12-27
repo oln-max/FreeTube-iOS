@@ -1,6 +1,6 @@
 name: FreeTube
 options:
-  bundleIdPrefix: com.oln404
+  bundleIdPrefix: com.oln..5
 targets:
   FreeTube:
     type: application
@@ -18,7 +18,7 @@ targets:
           NSAllowsArbitraryLoads: true
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.oln404.freetube
+        PRODUCT_BUNDLE_IDENTIFIER: com.oln..5.freetube
         CODE_SIGNING_ALLOWED: "NO"
         CODE_SIGNING_REQUIRED: "NO"
         CODE_SIGN_IDENTITY: ""
