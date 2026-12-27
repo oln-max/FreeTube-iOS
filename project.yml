@@ -5,7 +5,7 @@ targets:
   FreeTube:
     type: application
     platform: iOS
-    deploymentTarget: "14.0"
+    deploymentTarget: "15.0"
     sources: [FreeTube]
     info:
       path: FreeTube/Info.plist
