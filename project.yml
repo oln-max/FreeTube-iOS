@@ -1,0 +1,24 @@
+name: FreeTube
+options:
+  bundleIdPrefix: com.oln404
+targets:
+  FreeTube:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources: [FreeTube]
+    info:
+      path: FreeTube/Info.plist
+      properties:
+        CFBundleDisplayName: FreeTube
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.oln404.freetube
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
